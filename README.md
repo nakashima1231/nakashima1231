@@ -19,6 +19,7 @@ Fora do código: jogos. Tanto jogar quanto entender como foram feitos.
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [🛒 CRUD de loja](https://github.com/nakashima1231javaCRUD) | CRUD completo de loja com estoque | Java · SpringBoot · Postgres · Docker |
 | [📱Eye-Tracker](https://github.com/nakashima1231/eye-tracking) | Aplicativo para rastreamento ocular | Typescript |
 | [🔐 nodejs-auth-jwt](https://github.com/nakashima1231/nodejs-auth-jwt) | API REST de autenticação com JWT, bcrypt e painel admin | Node.js · Express · MySQL |
 | [⚔️ CLI-DungeonCrawler](https://github.com/nakashima1231/CLI-DungeonCrawler) | RPG de texto com sistema de classes, dungeon aleatória e boss final | Python |
